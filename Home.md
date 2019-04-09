@@ -17,3 +17,7 @@ leaving out the VGA enables most of the above to work with the simplest cpu opti
 
 ![omdazz board](https://github.com/DavidJRichards/pdp2011/blob/master/IMG_20190331_205945.png)
 
+![Board features](https://github.com/DavidJRichards/pdp2011/blob/master/HTB1fDdBdASWBuNjSszdq6zeSpXag.jpg)
+
+![Board pin map](https://github.com/DavidJRichards/pdp2011/blob/master/HTB1VOPxX32DK1JjSZFOq6ybwFXar.jpg)
+
