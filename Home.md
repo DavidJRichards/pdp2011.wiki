@@ -3,6 +3,7 @@ Welcome to the pdp2011 wiki!
 Changes from original code include:
 
 * Rebuild to run on omdaxzz fpga development board with ALtera Cyclone IV EP4CE10E22C8N
+* reconfigured to use onboard 64Mb sdram
 * Multiplexed 4 digit seven segment LED display.
 * Single bit rgb VGA output.
 * Second serial port with RTS/CTS handshake with 300 bps option.
