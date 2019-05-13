@@ -3,7 +3,7 @@ Welcome to the pdp2011 wiki!
 Changes from original code include:
 
 * Rebuild to run on A_ESTF fpga development board with ALtera Cyclone IVEP4CE22F17C8N
-* Alternative configuration for OMDAZZ fpga development board with  EP4CE10E22C8N
+* Alternative configuration for [OMDAZZ](OMDAZZ) fpga development board with  EP4CE10E22C8N
 * reconfigured to use onboard 256Mb / 64Mb sdram
 * Multiplexed 4 digit seven segment LED display.
 * Amber screen VGA output.
