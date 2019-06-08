@@ -8,6 +8,8 @@ Changes from original code include:
 * Multiplexed 4 digit seven segment LED display.
 * Amber screen VGA output.
 * Switch to select system console on Serial or VGA port
+* Additional initialised ram at 160000 to 164776 for monitor rom code
+* Switch to disable all disk drives to force boot into monitor
 * Second serial port with RTS/CTS handshake with 300 bps option.
 * Multiplexed 8 digit on board seven segment display
 * 8 digit LED display with MAX7219 spi driver.
